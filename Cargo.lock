@@ -978,7 +978,9 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2a180dd8642fa45cdb7dd721cd4c11b1cadd4929ce112ebd8b9f5803cc79d536"
 dependencies = [
  "bitflags 2.13.2",
+ "block2",
  "dispatch2",
+ "libc",
  "objc2",
 ]
 
@@ -989,10 +991,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e022c9d066895efa1345f8e33e584b9f958da2fd4cd116792e15e07e4720a807"
 dependencies = [
  "bitflags 2.13.2",
+ "block2",
  "dispatch2",
+ "libc",
  "objc2",
  "objc2-core-foundation",
  "objc2-io-surface",
+ "objc2-metal",
 ]
 
 [[package]]
@@ -1783,7 +1788,7 @@ dependencies = [
 [[package]]
 name = "tpt-window"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-window#0b9bbfaa9f1dcbaa4541a35b35a2c417988f751b"
+source = "git+https://github.com/tpt-solutions/tpt-window#242b823b922877e78d63d436be6aaf0720073355"
 dependencies = [
  "raw-window-handle",
  "tpt-window-core",
@@ -1797,7 +1802,7 @@ dependencies = [
 [[package]]
 name = "tpt-window-core"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-window#0b9bbfaa9f1dcbaa4541a35b35a2c417988f751b"
+source = "git+https://github.com/tpt-solutions/tpt-window#242b823b922877e78d63d436be6aaf0720073355"
 dependencies = [
  "raw-window-handle",
  "web-time",
@@ -1806,10 +1811,12 @@ dependencies = [
 [[package]]
 name = "tpt-window-sys-cocoa"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-window#0b9bbfaa9f1dcbaa4541a35b35a2c417988f751b"
+source = "git+https://github.com/tpt-solutions/tpt-window#242b823b922877e78d63d436be6aaf0720073355"
 dependencies = [
  "objc2",
  "objc2-app-kit",
+ "objc2-core-foundation",
+ "objc2-core-graphics",
  "objc2-foundation",
  "raw-window-handle",
  "tpt-window-core",
@@ -1818,7 +1825,7 @@ dependencies = [
 [[package]]
 name = "tpt-window-sys-wasm"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-window#0b9bbfaa9f1dcbaa4541a35b35a2c417988f751b"
+source = "git+https://github.com/tpt-solutions/tpt-window#242b823b922877e78d63d436be6aaf0720073355"
 dependencies = [
  "js-sys",
  "raw-window-handle",
@@ -1830,7 +1837,7 @@ dependencies = [
 [[package]]
 name = "tpt-window-sys-wayland"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-window#0b9bbfaa9f1dcbaa4541a35b35a2c417988f751b"
+source = "git+https://github.com/tpt-solutions/tpt-window#242b823b922877e78d63d436be6aaf0720073355"
 dependencies = [
  "raw-window-handle",
  "smithay-client-toolkit",
@@ -1841,7 +1848,7 @@ dependencies = [
 [[package]]
 name = "tpt-window-sys-win32"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-window#0b9bbfaa9f1dcbaa4541a35b35a2c417988f751b"
+source = "git+https://github.com/tpt-solutions/tpt-window#242b823b922877e78d63d436be6aaf0720073355"
 dependencies = [
  "raw-window-handle",
  "tpt-window-core",
@@ -1851,7 +1858,7 @@ dependencies = [
 [[package]]
 name = "tpt-window-sys-x11"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-window#0b9bbfaa9f1dcbaa4541a35b35a2c417988f751b"
+source = "git+https://github.com/tpt-solutions/tpt-window#242b823b922877e78d63d436be6aaf0720073355"
 dependencies = [
  "libc",
  "raw-window-handle",
